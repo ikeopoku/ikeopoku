@@ -38,14 +38,14 @@ Google Sheets project demonstrating KPI tracking in property investment.
 
 **Business Intelligence**
 Google - Coursera.org
-(Actively learning — includes Tableau, SQL, BI tools, and dashboards)
+(Actively learning - includes Tableau, SQL, BI tools, and dashboards)
 
 **Advance Data Scientist**
 Institute of Analytics (IoA)- (Actively learning)
 Tools covered: Python, Tableau, Power BI, Spreadsheets, SQL, Data Literacy - Projects: Business case analysis, churn modelling, 
 
 **M.A. Economics (International Development)**  
-University of Essex, UK — *Merit*  
+University of Essex, UK - *Merit*  
 Focus:  Microeconomics, Economic Development Theory, Theory of Industrial Organisation, The Economic Geography of Employment, Innovation and Trade, Theories of International Relations, and Political Economy.  
 Research: Ghanaian Economic strategies used in staying in the United Kingdom.
 
@@ -69,5 +69,5 @@ culture
 
 ## Contact
 
-ikeopoku@outlook.com    
+Email: ikeopoku@outlook.com    
 Reading, UK  
