@@ -1,73 +1,102 @@
 # Hi, I'm Isaac Opoku
 
-Economics postgraduate | Data & Business Analyst | Product & Market Strategy Enthusiast  
-Based in Reading, UK | Python • Tableau • Excel • Power BI • Google Sheets • SQL
+**Economics | Quantitative Research | Data Analytics |
+Computational Social Science**
 
----
+Based in Reading, United Kingdom.
 
 ## About Me
 
-I'm a data-driven analyst with a passion for uncovering economic and operational insights using modern analytics tools. With hands-on experience in Python, Sql, spreadsheets, and business dashboards, I work across domains like energy transition, international development, and, product and market research.
+I am an economics postgraduate with a background in sociology,
+quantitative research, business analytics and commercial operations.
 
-Currently freelancing in Data business analytics, I'm actively growing my expertise in **Product and Markets**, especially in **forecasting, policy analysis, and regulatory dynamics**.
+I hold an MA in International Development (Economics) from
+the University of Essex, where my dissertation received a
+Distinction-level mark (70%).
 
----
+My research interests focus on socioeconomic inequality,
+digital inequality, economic development and the application
+of computational methods to social and economic research.
 
-## Skills & Tools
-
-- **Languages & Tools**: Python (Pandas, Seaborn, Matplotlib), Tableau, Power BI, Excel, Google Sheets, SQL
-- **Analysis Areas**: Market research, Forecasting, Visualization, Strategic Reporting
-- **Soft Skills**: Report writing, stakeholder communication, problem solving
-- **Certifications**: Python Analyst (IoA), Business Analyst (IoA), Business Intelligence (Google), Data Visualization
-
----
+I combine academic research with practical experience in
+banking, telecommunications, customer experience assessment
+and operational performance.
 
 ## Featured Projects
 
-### [New Product Launch Analysis](https://github.com/ikeopoku/new-product-launch-analysis)  
-A full Python-based market analysis using Forbes & Fortune datasets to explore how companies can launch products into competitive industries.  
-Merging, data cleaning, EDA, and industry-specific visualizations.
+### [Local AI Research Lab](https://github.com/ikeopoku/ai-research-lab-portfolio)
 
-### Hotel Performance Dashboard (Google Sheets)  
-Cap rate analysis, income trends, and occupancy rates across hotels visualized with dynamic Sheets formulas, charts, pivot tables, and dropdown filters.  
-Google Sheets project demonstrating KPI tracking in property investment.
+A self-hosted AI research and analytics platform integrating
+local language models, semantic document retrieval,
+web research and automated research reporting.
 
----
+The platform supports academic, economic, policy and market
+research without requiring a paid hosted AI API for its
+local inference workflow.
+
+**Technologies:** Python, Ollama, n8n, FastAPI, Qdrant,
+Docker, PostgreSQL, JupyterLab and RStudio.
+
+### [New Product Launch Analysis](https://github.com/ikeopoku/new-product-launch-analysis)
+
+Python-based market research and competitive industry
+analysis, incorporating data cleaning, exploratory data
+analysis and industry-specific visualisation.
+
+**Technologies:** Python, pandas, Matplotlib and Seaborn.
+
+### [Hotel Performance Dashboard](https://github.com/ikeopoku/hotel-booking-dashboard)
+
+Business intelligence dashboard examining hotel income,
+occupancy rates, investment performance and operational
+indicators.
+
+**Technologies:** Google Sheets, pivot tables and
+interactive data visualisation.
+
+## Research Interests
+
+- Computational social science
+- Digital inequality and socioeconomic outcomes
+- Development economics
+- Quantitative policy evaluation
+- Econometrics and applied statistics
+- Machine learning applications in social research
+- Digital transformation and market intelligence
+
+## Technical Skills
+
+| Area | Tools and Methods |
+|---|---|
+| Programming | Python, R, SQL |
+| Statistical Analysis | Stata, SPSS, descriptive statistics |
+| Econometrics | Panel-data regression, fixed and random effects |
+| Data Analytics | pandas, NumPy, Matplotlib, Seaborn |
+| Business Intelligence | Power BI, Tableau, Excel, Google Sheets |
+| Databases | PostgreSQL, PostGIS, Qdrant |
+| Research Automation | n8n, Ollama, FastAPI |
+| Research Infrastructure | Docker, Ubuntu, JupyterLab, RStudio |
 
 ## Education
 
-**Business Intelligence**
-Google - Coursera.org
-(Actively learning - includes Tableau, SQL, BI tools, and dashboards)
+**Harvard Extension School**
+Mathematics Preparation — Calculus I and II
+(Calculus I completed; Calculus II result pending)
 
-**Advance Data Scientist**
-Institute of Analytics (IoA)- (Actively learning)
-Tools covered: Python, Tableau, Power BI, Spreadsheets, SQL, Data Literacy - Projects: Business case analysis, churn modelling, 
+**University of Essex**
+MA International Development (Economics) — Merit
 
-**M.A. Economics (International Development)**  
-University of Essex, UK - *Merit*  
-Focus:  Microeconomics, Economic Development Theory, Theory of Industrial Organisation, The Economic Geography of Employment, Innovation and Trade, Theories of International Relations, and Political Economy.  
-Research: Ghanaian Economic strategies used in staying in the United Kingdom.
+**University of Ghana**
+BA Sociology with Theatre Arts
 
----
+## Professional Memberships
 
-## Online Presence
+- Fellow, Royal Statistical Society
+- Associate Member, Institute of Analytics
+- Member, Society of Professional Economists
 
-- [Medium Blog](https://medium.com/@ikeopoku)
+## Professional Links
+
+- [LinkedIn](https://www.linkedin.com/in/isaac-opoku-analytics-economics-specialist/)
 - [Portfolio Website](https://sites.google.com/view/isaac-opoku)
-- [LinkedIn](https://www.linkedin.com/in/isaac-opoku-analytics-economics-specialist)
-- [GitHub Projects](https://github.com/ikeopoku)
-
----
-
-## Interests
-
-Product and market research • AI in economics • Strategic gaming • Policy innovation • Development economics • Travel & 
-culture
-
----
-
-## Contact
-
-Email: ikeopoku@outlook.com    
-Reading, UK  
+- [Medium](https://medium.com/@ikeopoku)
